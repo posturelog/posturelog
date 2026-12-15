@@ -1,0 +1,133 @@
+[
+ {
+  "match": "^mozilla maintenance service$|update helper|refresh manager|auto updater|^microsoft edge update$|^google update|^nvidia update|^intel\\(r\\) update manager|flexnetactivationservice",
+  "class": "component"
+ },
+ {
+  "match": "^vs_|extension sdk|windows sdk|^sdk arm64|universal crt|winappruntime|windowsappruntime|ui xaml|\\.net native|experience pack|^ink\\.handwriting|handwriting recognition| session$|^sessionmanager$|language support|resources$|interop assemblies|finalizer|hosting suppor|kits configuration|certification kit|application verifier|setup configuration|multi-targeting pack|vcpp_crt|^uup$|udk package|^msxml|^vs script debugging|batch parser|connection info|common files|client tools|full text search|vss writer|database engine shared|services hub|roslyn language|xaml designer|tools for \\.net|active directory authentication library|^windows ml runtime|^widgets platform runtime|^winappdeploy$|^microsoft aifabric|^microsoft-inhalt$|^windows package manager source|^windows sdk addon",
+  "class": "component"
+ },
+ {
+  "match": "^microsoft teams meeting add-in",
+  "class": "component"
+ },
+ {
+  "match": "^microsoft visual c\\+\\+ (\\d{4})",
+  "class": "runtime",
+  "product": "-",
+  "note": "Visual C++ runtime; no source in endoflife.date"
+ },
+ {
+  "match": "^microsoft (?:\\.net|windows desktop) (?:runtime|host)(?: fx resolver)?\\s*-?\\s*(\\d+)\\.",
+  "on": "raw",
+  "class": "runtime",
+  "product": "dotnet",
+  "cycle": "\\1"
+ },
+ {
+  "match": "^java (\\d+) update",
+  "on": "raw",
+  "class": "runtime",
+  "product": "oracle-jdk",
+  "cycle": "\\1"
+ },
+ {
+  "match": "^microsoft build of openjdk (\\d+)",
+  "on": "raw",
+  "class": "runtime",
+  "product": "microsoft-build-of-openjdk",
+  "cycle": "\\1"
+ },
+ {
+  "match": "sql server 2008 r2",
+  "on": "raw",
+  "class": "app",
+  "product": "mssqlserver",
+  "cycle": "10.50"
+ },
+ {
+  "match": "sql server 2008(?! r2)",
+  "on": "raw",
+  "class": "app",
+  "product": "mssqlserver",
+  "cycle": "10.00"
+ },
+ {
+  "match": "sql server 2012",
+  "on": "raw",
+  "class": "app",
+  "product": "mssqlserver",
+  "cycle": "11.0"
+ },
+ {
+  "match": "sql server 2014",
+  "on": "raw",
+  "class": "app",
+  "product": "mssqlserver",
+  "cycle": "12.0"
+ },
+ {
+  "match": "sql server 2016",
+  "on": "raw",
+  "class": "app",
+  "product": "mssqlserver",
+  "cycle": "13.0"
+ },
+ {
+  "match": "sql server 2017",
+  "on": "raw",
+  "class": "app",
+  "product": "mssqlserver",
+  "cycle": "14.0"
+ },
+ {
+  "match": "sql server 2019",
+  "on": "raw",
+  "class": "app",
+  "product": "mssqlserver",
+  "cycle": "15.0"
+ },
+ {
+  "match": "sql server 2022",
+  "on": "raw",
+  "class": "app",
+  "product": "mssqlserver",
+  "cycle": "16.0"
+ },
+ {
+  "match": "^microsoft visual studio 2015",
+  "class": "runtime",
+  "product": "visual-studio",
+  "cycle": "14.0"
+ },
+ {
+  "match": "^visual studio build tools (\\d{4})",
+  "class": "app",
+  "product": "visual-studio"
+ },
+ {
+  "match": "^(?:microsoft )?visual studio code$|^vscodium$",
+  "class": "app",
+  "product": "-"
+ },
+ {
+  "match": "treiber|driver|chipset|chipsatz|physx|^intel.*(?:management engine|rapid storage|processor graphics|network connections|opencl|trusted connect)|^realtek|^nvidia (?:systemsteuerung|control panel|install application|virtual audio)|^goodix|^ene_qsi|^trackpoint|^amd radeon software|^dolby",
+  "class": "driver",
+  "product": "-"
+ },
+ {
+  "match": "^nvidia grafiktreiber",
+  "class": "driver",
+  "product": "nvidia"
+ },
+ {
+  "match": "^(?:3d-viewer|anruf|app installer|app-resolver|asynctextservice|augensteuerung|capturepicker|copilot|cross device experience host|datei-explorer|desktop-app-web-viewer|devtools-client für microsoft edge|dialogfeld für anmeldeinformationen|dialogfeld zum hinzufügen von ordnervorschlägen|e-mail und konten|einstellungen|erfassungsportalablauf|game bar|game speech window|gerät sicher entfernen|geschäfts- oder schulkonto|heif-bilderweiterung|hevc-videoerweiterungen vom gerätehersteller|hilfe anfordern|host der store-benutzeroberfläche|ihr konto|av1 video extension|avc encoder-videoerweiterung|raw-bilderweiterung|vp9-videoerweiterungen|webmedienerweiterungen|webp-bilderweiterung|mixed reality portal|msn weather|ncsiuwpapp|onenote for windows|outlook for windows|paint 3d|phone link|smartphone-link|pinningconfirmationdialog|prüfung|snip & sketch|snipping tool|solitaire & casual games|sperrbildschirm-app zugewiesener zugriff|sprachausgabe|remotehilfe|druckerwarteschlange|dev home|microsoft bing|microsoft clipchamp|microsoft family safety|microsoft store|microsoft edge webview2-laufzeit|microsoft windows startmenuexperiencehost|windows-[a-zäöü]+|windows druck|windows defender smartscreen|windows hello-setup|windows feature experience pack|verbesserungen an der windows-anwendungskompatibilität|verbindungsfluss des netzwerks|query processor session|screen region detection session|semantic text session|text recognition session|image .* session|internet explorer|microsoft edge|xbox.*|cortana|fotos|kalender|karten|kamera|rechner|editor|uhr|wetter|tipps|feedback-hub|paint|notizen|medienwiedergabe|filme & tv|groove-musik|microsoft teams|microsoft to do|power automate|quick assist|microsoft photos|windows terminal)$",
+  "publisher": "microsoft",
+  "class": "inbox"
+ },
+ {
+  "match": "^adobe acrobat reader|^7-zip|ghostscript|^vlc media player$|^ccleaner|^cdburnerxp$|^freefilesync$|^sumatrapdf$|^rustdesk$|^tailscale$|^audacity$|^handbrake$|^crystaldiskinfo$|^kopiaui$|^github cli$|^llvm$|^chocolatey|^macrium reflect|^minitool|^skype$|^redmon|^freepdf|^codemeter|^litemanager|^samsung magician$|^lenovo|^hp support|^brother|^sandisk|^dashboard$|^parsec|^lemonade server$|^shield",
+  "class": "app",
+  "product": "-"
+ }
+]

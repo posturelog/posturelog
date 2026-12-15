@@ -1,0 +1,21 @@
+version = 1
+SPDX-PackageName = "PostureLog"
+SPDX-PackageDownloadLocation = "https://github.com/posturelog/posturelog"
+
+[[annotations]]
+path = ["ids/**"]
+precedence = "closest"
+SPDX-FileCopyrightText = "2026 Alex Sokolov"
+SPDX-License-Identifier = "Apache-2.0"
+
+[[annotations]]
+path = ["data/**", "docs/**", "README.md", "CONTRIBUTING.md", "REUSE.toml", ".gitignore"]
+precedence = "closest"
+SPDX-FileCopyrightText = "2026 Alex Sokolov"
+SPDX-License-Identifier = "CC0-1.0"
+
+[[annotations]]
+path = ["core/**", "evidence/**"]
+precedence = "closest"
+SPDX-FileCopyrightText = "2026 Alex Sokolov"
+SPDX-License-Identifier = "AGPL-3.0-or-later"

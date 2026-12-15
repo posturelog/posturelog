@@ -1,0 +1,20 @@
+# SPDX-FileCopyrightText: 2026 Alex Sokolov
+# SPDX-License-Identifier: Apache-2.0
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "posturelog-ids"
+version = "0.0.1"
+description = "Map installed software to purl, CPE and end-of-life data"
+readme = "README.md"
+license = "Apache-2.0"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/posturelog/posturelog"
+
+[tool.setuptools.packages.find]
+where = ["src"]

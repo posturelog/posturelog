@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+.venv/
+# never commit real inventories
+*.tsv
+!ids/tests/**/*.tsv
+products_full.json
+full
