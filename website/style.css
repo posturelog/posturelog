@@ -7,3 +7,5 @@ h2 { font-size: 1.15rem; margin: 2rem 0 .5rem; }
 a { color: LinkText; }
 ul { padding-left: 1.25rem; }
 footer { max-width: 42rem; margin: 0 auto; padding: 0 1.25rem 2rem; font-size: .9rem; }
+.brand { display: flex; align-items: center; gap: .6rem; }
+.brand-link { display: inline-flex; align-items: center; gap: .4rem; font-weight: 600; }
