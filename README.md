@@ -10,7 +10,7 @@ PostureLog is an open-source service for your own network. It records which devi
 
 Small regulated organisations (medical and dental practices, law firms, small companies under NIS2) must keep an inventory of their hardware and software and must know which software no longer gets security updates. In practice this is done by hand in spreadsheets, or not at all.
 
-The hardest technical part is not collecting the inventory (GLPI-Agent and osquery do that well). It is **identifying** what was collected: a Windows program appears as a free-text registry `DisplayName` such as `Microsoft .NET Host FX Resolver - 6.0.13 (x64)`. There is no open, shared mapping from these names to stable identifiers such as [purl](https://github.com/package-url/purl-spec), CPE or an [endoflife.date](https://endoflife.date) product. Every tool builds its own closed rules.
+The hardest technical part is not collecting the inventory (GLPI-Agent and osquery do that well). It is **identifying** what was collected: a Windows program appears as a free-text registry `DisplayName` such as `Microsoft .NET Host FX Resolver - 6.0.13 (x64)`. There is no open, shared mapping from these names to stable identifiers such as [purl](https://github.com/package-url/purl-spec), CPE or an [endoflife.date](https://endoflife.date) product. Every tool builds its own rules, tied to that tool.
 
 ## Repository layout
 
@@ -30,10 +30,10 @@ The prototype normalizer was run on real Windows software lists (only aggregate 
 
 | Approach | Share of relevant entries mapped to a product with end-of-life data |
 |---|---|
-| naive exact name match | 0 – 3 % |
-| generic cleaning rules | 2 – 6 % |
+| naive exact name match | 0 – 4 % |
+| generic cleaning rules | 2 – 10 % |
 | + 22 seed rules | 13 – 24 % |
-| + same seed rules on 2 unseen servers | 21 % |
+| same seed rules on unseen devices (2 servers / 1 office PC) | 21 % / 10 % |
 
 A further 31 – 58 % of entries are recognised products for which no open end-of-life source exists.
 
@@ -47,6 +47,12 @@ PYTHONPATH=src python3 -m posturelog_ids.measure --eol full --seed ../data/seed_
 ```
 
 `my-software.tsv` is a tab-separated list with the columns `name`, `version`, `publisher`.
+
+## Contact
+
+- Website: <https://posturelog.org>
+- Project: dev@posturelog.org
+- Security issues: security@posturelog.org (see [security.txt](https://posturelog.org/.well-known/security.txt))
 
 ## Contributing
 
